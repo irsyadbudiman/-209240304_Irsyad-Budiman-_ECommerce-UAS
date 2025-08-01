@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="id">
+<!-- Nama Toko-->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Coffee E-Commerce</title>
+
+   <!-- Header -->
+   <header>
+    <div class="container nav-container">
+      <div class="logo">My Coffee</div>
+      <nav>
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#produk">Produk</a></li>
+          <li><a href="#keranjang">Keranjang</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+</head>
+</body>
+  <!-- Beranda -->
+  <section id="beranda" class="container">
+    <div class="hero">
+      <h2>My Coffee is Yours Too</h2>
+      <p>Toko kami menyediakan berbagai jenis biji kopi dengan kualitas tinggi</p>
+      <p>Silahkan cari kopi kesukaan kamu di sini</p>
+    </div>
+  </section>
+  <!-- Detail Produk,Tombol beli,dan keranjang -->
+    <section id="produk">
+      <div class="product-grid">
+        <article class="product">
+          <img src="c:\Users\HP\OneDrive\图片\Arabika.jpg" alt="Arabika">
+          <div class="product-content">
+            <h3>Arabika</h3>
+            <p class="description">Rasa yang halus, lembut, asam yang seimbang dengan nuansa buah yang khas.</p>
+            <p class="price">Rp 100.000</p>
+            <button class="btn"
+              onclick="buyNow('Arabika', 100000, 'c:\Users\HP\OneDrive\图片\Arabika.jpg')">
+              Beli
+            </button>
+            <button class="btn"
+              onclick="addToCart('Arabika', 100000, 'c:\Users\HP\OneDrive\图片\Arabika.jpg')">
+              Keranjang
+            </button>
+          </div>
+        </article>
+      <div class="product-grid">
+        <article class="product">
+          <img src="c:\Users\HP\OneDrive\图片\Robusta.jpg" alt="Robusta">
+          <div class="product-content">
+            <h3>Robusta</h3>
+            <p class="description">Rasa kuat, pahit, dan memiliki aroma khas. Sering digunakan untuk espresso.</p>
+            <p class="price">Rp 100.000</p>
+            <button class="btn"
+               onclick="buyNow('Robusta', 100000, 'c:\Users\HP\OneDrive\图片\Robusta.jpg')">
+               Beli
+            </button>
+            <button class="btn"
+              onclick="addToCart('Robusta', 100000, 'c:\Users\HP\OneDrive\图片\Robusta.jpg')">
+              Keranjang
+            </button>
+          </div>
+        </article>
+      <div class="product-grid">
+        <article class="product">
+          <img src="c:\Users\HP\OneDrive\图片\Liberika.jpeg" alt="Liberika">
+          <div class="product-content">
+            <h3>Liberika</h3>
+            <p class="description">Rasa unik dengan aroma buah-buahan tropis yang kuat dengan tampilan biji kopi yang lebih besar.</p>
+            <p class="price">Rp 150.000</p>
+            <button class="btn"
+              onclick="buyNow('Liberika', 150000, 'c:\Users\HP\OneDrive\图片\Liberika.jpeg')">
+              Beli
+            </button>
+            <button class="btn"
+              onclick="addToCart('Liberika', 150000, 'c:\Users\HP\OneDrive\图片\Liberika.jpeg')">
+              Keranjang
+            </button>
+          </div>
+        </article>
+      <div class="product-grid">
+        <article class="product">
+          <img src="c:\Users\HP\OneDrive\图片\Luwak.jpg" alt="Luwak">
+          <div class="product-content">
+            <h3>Luwak</h3>
+            <p class="description">Rasa halus, rendah asam dan tidak terlalu pahit. Sesuai dengan namanya kopi ini terproses melalui saluran pencernaan hewan luwak.</p>
+            <p class="price">Rp 200.000</p>
+            <button class="btn"
+              onclick="buyNow('Luwak', 200000, 'c:\Users\HP\OneDrive\图片\Luwak.jpg')">
+              Beli
+            </button>
+            <button class="btn"
+              onclick="addToCart('Luwak', 200000, 'c:\Users\HP\OneDrive\图片\Luwak.jpg')">
+              Keranjang
+            </button>
+          </div>
+        </article>
+      <div class="product-grid">
+        <article class="product">
+          <img src="c:\Users\HP\OneDrive\图片\Toraja.jpg" alt="Toraja">
+          <div class="product-content">
+            <h3>Toraja</h3>
+            <p class="description">Rasa kompleks dengan nuansa buah, bunga, dan rempah-rempah. beraroma kuat nuansa tanah dan kayu.</p>
+            <p class="price">Rp 120.000</p>
+            <button class="btn"
+               onclick="buyNow('Toraja', 120000, 'c:\Users\HP\OneDrive\图片\Toraja.jpg')">
+               Beli
+            </button>
+            <button class="btn"
+              onclick="addToCart('Toraja', 120000, 'c:\Users\HP\OneDrive\图片\Toraja.jpg')">
+              Keranjang
+            </button>
+          </div>
+        </article>
+    </section>
+  <!--Untuk keranjang-->
+    <section id="keranjang" class="container">
+    <div class="hero"
+      <h3>Keranjang</h3>
+    <div id="cart-items">
+      <p>Belum menambahkan produk manapun</p>
+    </div>
+      <p id="cart-total">Total: Rp0</p>
+    </section>
+  <!-- Untuk Informasi Kontak & Footer -->
+    <footer>
+      <section id="kontak" class="contact">
+        <h3>Informasi Kontak</h3>
+        <p>MyCoffe0123@gmail.com | 0818-0963-8819</p>
+        <P>Jl.Raya Adidaya No.16, Kota Bandung</P>
+        <p>&copy; MyCoffee.</p>
+      </section>
+    </footer>
+</body>
+</html>
+
+<!--Untuk Tampilan/ CSS-->
+<style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'cursive', sans-serif;
+      background-color: #702702;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    /* Header */
+    header {
+      background-color: rgb(252, 184, 48),;
+      color: #fbf9f8;
+      padding: 15px 0;
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: #fcfcfc;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Beranda*/
+    .hero {
+      background-color: #fbfbfa;
+      padding: 40px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      color: #f8cd58;
+    }
+
+    /* PRODUK */
+    #produk h3 {
+      margin-bottom: 20px;
+      font-size: 1.6rem;
+      color: #f8cd58;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+    }
+
+    .product {
+      background: #fcfcfb;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(83, 81, 81, 0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .product-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+
+    .product img {
+      max-width: 100%;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .product-content {
+      text-align: center;
+    }
+
+    .product .price {
+      font-weight: bold;
+      color: rgb(71, 25, 8);
+      margin: 10px 0;
+    }
+
+    .btn {
+      background-color: #0cff08;
+      border: none;
+      color: white;
+      padding: 8px 16px;
+      margin-top: 10px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background-color: #0cff08;
+    }
+
+    /*Keranjang*/
+    .hero {
+      background-color: #fbfbfa;
+      padding: 40px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #252424;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    
+    /*Responsif Di Berbagai Media (Laptop, Hp, Tablet)*/
+  @media (min-width: 320px) { .products { grid-template-columns: 1fr; } }
+  @media (min-width: 768px) { .products {  grid-template-columns: repeat(2, 1fr);   } }
+  @media (min-width: 1200px) { .products {  grid-template-columns: repeat(3, 1fr);  } }
+</style>
+
+<!--JavaScript Agar Interaktif-->
+<script>
+    const cart = [];
+
+    function addToCart(name, price, img) {
+      cart.push({ name, price, img });
+      renderCart();
+      document.getElementById('keranjang').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function renderCart() {
+      const cartItemsDiv = document.getElementById('cart-items');
+      const cartTotalP = document.getElementById('cart-total');
+      cartItemsDiv.innerHTML = '';
+
+      if (cart.length === 0) {
+        cartItemsDiv.innerHTML = '<p>Belum menambahkan produk manapun</p>';
+        cartTotalP.textContent = 'Total: Rp0';
+        return;
+      }
+
+      let total = 0;
+      const ul = document.createElement('ul');
+
+      cart.forEach((item, idx) => {
+        total += item.price;
+
+        const li = document.createElement('li');
+        const imgEl = document.createElement('img');
+        imgEl.src = item.img;
+        imgEl.alt = item.name;
+
+        const info = document.createElement('div');
+        info.innerHTML = `<strong>${item.name}</strong><br>Rp${item.price.toLocaleString()}`;
+        info.style.marginRight = '1rem';
+
+        const btn = document.createElement('button');
+        btn.textContent = 'Hapus';
+        btn.onclick = () => {
+          cart.splice(idx, 1);
+          renderCart();
+        };
+
+        const buyButton = document.createElement('button');
+        buyButton.textContent = 'Beli';
+        buyButton.onclick = ()  => {
+          alert('Anda telah membeli produk');
+          cart.splice(idx, 1);
+          renderCart();
+        };
+
+        li.append(imgEl, info, btn, buyButton);
+        ul.appendChild(li);
+      });
+
+      cartItemsDiv.appendChild(ul);
+      cartTotalP.textContent = 'Total: Rp' + total.toLocaleString();
+    }
+    function buyNow(name, price, img) {
+    alert('Kamu membeli kopi di toko kami');
+    }
+  </script>
